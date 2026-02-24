@@ -1,0 +1,19 @@
+{
+  "name": "invoicegen-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.1.0",
+    "lowdb": "^3.0.0",
+    "nanoid": "^4.0.0",
+    "puppeteer": "^21.0.0",
+    "sanitize-html": "^2.11.0",
+    "sha.js": "^2.4.11"
+  }
+}

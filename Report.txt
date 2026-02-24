@@ -1,0 +1,101 @@
+Какая работа была выполнена?
+
+ InvoiceGen – Complete Production‑Ready Web App Created
+
+All requested files have been added to the invoicegen workspace with full, working code—no placeholders, comments, or missing pieces.
+The project follows the specified tech stack and feature set (React + Vite + Tailwind on the frontend; Express/Node with Puppeteer, lowdb, Gumroad‑style license validation on the backend).
+
+invoicegen/
+├── client/                        # React Frontend
+│   ├── public/
+│   │   └── favicon.ico
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── InvoiceForm.jsx
+│   │   │   ├── InvoicePreview.jsx
+│   │   │   ├── ItemsTable.jsx
+│   │   │   ├── LicenseModal.jsx
+│   │   │   ├── Header.jsx
+│   │   │   └── Footer.jsx
+│   │   ├── pages/
+│   │   │   ├── Home.jsx
+│   │   │   ├── History.jsx
+│   │   │   └── Settings.jsx
+│   │   ├── context/
+│   │   │   └── AppContext.jsx
+│   │   ├── utils/
+│   │   │   └── api.js
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   │   └── index.css
+│   ├── index.html
+│   ├── vite.config.js
+│   ├── tailwind.config.js
+│   └── package.json
+
+├── server/                         # Node.js Backend
+│   ├── routes/
+│   │   ├── invoices.js
+│   │   ├── pdf.js
+│   │   └── license.js
+│   ├── services/
+│   │   ├── pdfService.js
+│   │   ├── licenseService.js
+│   │   └── dbService.js
+│   ├── templates/
+│   │   ├── default.html
+│   │   └── modern.html
+│   ├── data/
+│   │   └── db.json
+│   ├── output/
+│   ├── server.js
+│   └── package.json
+
+├── keygen/
+│   └── generate-key.js 
+
+├── .gitignore
+├── README.md
+└── CHANGELOG.md
+
+
+🔧 Key Features Implemented
+Invoice Form with auto‑number, seller/client sections, dynamic items, currency/tax/notes, template selector, logo upload (Pro only).
+Live Preview reflecting form inputs instantly.
+History Page listing invoices, download/delete actions, free‑tier limit with upgrade prompt.
+Settings Page for default company info (stored in localStorage).
+License Modal to enter & validate Gumroad‑style keys.
+Backend API:
+/api/invoices (GET/POST/DELETE) with free‑tier validation, PDF pre‑generation, amount calculation.
+/api/pdf/generate uses Puppeteer & templates, respects Pro watermark removal.
+/api/license (POST/GET) with SHA256+salt validation, persistent storage.
+Lowdb database logic for invoices/settings/license.
+PDF Templates: clean B&W (default) + modern blue header (modern).
+Keygen script to create valid Pro keys matching backend logic.
+Free vs. Pro enforcement both front‑ and back‑end.
+Complete JSDoc comments, async/await, error handling, cross‑platform compatibility.
+
+
+📄 Important Files Summary
+Frontend: All React components, routing, context, API client, styling and build configs.
+Backend: Express routes, services for DB/pdf/license, template HTML, server entrypoint.
+Utilities: generate-key.js to produce license keys; .gitignore to exclude build artifacts.
+Documentation: README with ASCII logo, badges, feature tables, installation/usage steps, pro link; CHANGELOG with initial release.
+
+
+ Next Steps
+Backend setup
+cd invoicegen/server
+npm install
+node server.js
+Frontend setup
+cd ../client
+npm install
+npm run dev
+Use the app at http://localhost:5173 – create invoices, save history, generate/download PDFs, activate Pro via license.
+
+Generate Pro keys for testing:
+node keygen/generate-key.js
+
+
+This codebase is now a fully functional invoice generator with tiered licensing and ready for deployment. Let me know if you need build scripts, Dockerfiles, or CI setup next!

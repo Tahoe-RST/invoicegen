@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Invoice {{number}}</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; }
+    .header { background: #1e40af; color: #fff; padding: 20px; }
+    .logo { max-height: 80px; }
+    .content { padding: 20px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #ddd; padding: 8px; }
+    .right { text-align: right; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    {{logo}}
+    <h1>Invoice</h1>
+  </div>
+  <div class="content">
+    <div>
+      <strong>Invoice #:</strong> {{number}}<br>
+      <strong>Date:</strong> {{date}}<br>
+      <strong>Due:</strong> {{dueDate}}<br>
+    </div>
+    <div style="margin-top:20px;">
+      <strong>From:</strong><br>
+      {{sellerName}}<br>
+      {{sellerEmail}}<br>
+      {{sellerAddress}}<br>
+      {{sellerPhone}}<br>
+    </div>
+    <div style="margin-top:20px;">
+      <strong>To:</strong><br>
+      {{clientName}}<br>
+      {{clientEmail}}<br>
+      {{clientAddress}}<br>
+    </div>
+    <table>
+      <thead>
+        <tr><th>Description</th><th>Qty</th><th>Unit Price</th><th>Total</th></tr>
+      </thead>
+      <tbody>
+        {{items}}
+      </tbody>
+    </table>
+    <div class="right" style="margin-top:20px;">
+      Tax: {{tax}}%<br>
+      Notes: {{notes}}<br>
+    </div>
+  </div>
+</body>
+</html>

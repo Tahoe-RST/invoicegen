@@ -1,0 +1,31 @@
+{
+  "invoices": [
+    {
+      "id": "Y6zDH3pbsOHj_zlVTfewt",
+      "number": "INV-2025-533",
+      "date": "2026-02-13",
+      "dueDate": "2026-02-14",
+      "seller": {
+        "name": "eqwe",
+        "email": "qweqwe",
+        "address": "eqweqw",
+        "phone": "weqweqweeqwe",
+        "logo": null
+      },
+      "client": {
+        "name": "qweqwe",
+        "email": "qweqw",
+        "address": "qeqweqw"
+      },
+      "items": [],
+      "currency": "UZS",
+      "tax": "5",
+      "notes": "asdf",
+      "template": "default",
+      "amount": "0.00",
+      "status": "saved"
+    }
+  ],
+  "settings": {},
+  "license": {}
+}
